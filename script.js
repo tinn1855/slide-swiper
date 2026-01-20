@@ -26,9 +26,9 @@ swiperWrapper.innerHTML = slidesData
   .map(
     (slide) => `
   <div class="swiper-slide">
-    <figure class="slide">
+    <section class="slide">
       <img src="${slide.src}" alt="${slide.alt}" />
-    </figure>
+    </section>
   </div>
 `,
   )
